@@ -1,9 +1,11 @@
-@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap");
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
 
 :root {
-  font-family: "DM Sans", sans-serif;
+  font-family: "Nunito", sans-serif;
   color: #172033;
-  background: #f5f7fb;
+  background: #fffafa;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
@@ -20,14 +22,18 @@ body {
   margin: 0;
 }
 
+.app-shell {
+  min-height: 100vh;
+}
+
 .page {
   display: grid;
-  min-height: 100vh;
+  min-height: calc(100vh - 88px);
   place-items: center;
   padding: 32px 20px;
   background:
-    radial-gradient(ellipse at 50% 0%, #e8edff 0, transparent 48%),
-    #f5f7fb;
+    radial-gradient(ellipse at 50% 0%, #ffe4e6 0, transparent 48%),
+    #fffafa;
 }
 
 .hero {
@@ -36,7 +42,7 @@ body {
 }
 
 .eyebrow {
-  color: #6875a5;
+  color: #9f1239;
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.18em;
@@ -44,7 +50,7 @@ body {
 
 h1,
 h2 {
-  font-family: "Manrope", sans-serif;
+  font-family: "Nunito", sans-serif;
 }
 
 h1 {
@@ -123,4 +129,10 @@ footer {
   margin-top: 28px;
   color: #9299aa;
   font-size: 12px;
+}
+
+@media (max-width: 767px) {
+  .page {
+    min-height: calc(100vh - 130px);
+  }
 }

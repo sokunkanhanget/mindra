@@ -1,17 +1,22 @@
 
+import Navbar from "./components/Navbar.jsx";
+
 export default function App() {
   return (
-    <main className="page">
-      <section className="hero">
-        <div className="eyebrow">YOUR NEW WORKSPACE</div>
+    <div className="app-shell">
+      <Navbar />
 
-        <h1>Welcome to Mindra</h1>
+      <main className="page" id="home">
+        <section className="hero">
+          <div className="eyebrow">YOUR NEW WORKSPACE</div>
 
-        <p className="intro">
-          A space to share your thoughts, stories, and ideas anonymously.
-        </p>
+          <h1>Welcome to Mindra</h1>
 
-      </section>
-    </main>
+          <p className="intro">
+            A space to share your thoughts, stories, and ideas anonymously.
+          </p>
+        </section>
+      </main>
+    </div>
   );
 }
