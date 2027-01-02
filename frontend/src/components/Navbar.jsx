@@ -9,7 +9,7 @@ export default function Navbar() {
         <a className="text-sm font-semibold text-red-900 no-underline hover:text-red-950 max-md:text-[13px]" href="#home">Home</a>
         <a className="text-sm font-semibold text-slate-600 no-underline hover:text-red-900 max-md:text-[13px]" href="#explore">Explore</a>
         <a className="text-sm font-semibold text-slate-600 no-underline hover:text-red-900 max-md:text-[13px]" href="#categories">Categories</a>
-        <a className="text-sm font-semibold text-slate-600 no-underline hover:text-red-900 max-md:text-[13px]" href="#about">My Space </a>
+        <a className="text-sm font-semibold text-slate-600 no-underline hover:text-red-900 max-md:text-[13px]" href="#about">My Space</a>
       </nav>
 
       <a

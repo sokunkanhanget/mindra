@@ -1,5 +1,6 @@
 
 import Navbar from "./components/Navbar.jsx";
+import Footer from "./components/Footer.jsx";
 
 export default function App() {
   return (
@@ -17,6 +18,7 @@ export default function App() {
           </p>
         </section>
       </main>
+      <Footer />
     </div>
   );
 }
